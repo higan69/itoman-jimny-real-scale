@@ -1,2 +1,3 @@
-# itoman-jimny-real-scale
-糸満ジムニー散歩 実物大スケール Godot Web game
+# 糸満ジムニー散歩 実物大確認版
+
+Godot Web export deployed by GitHub Actions.
